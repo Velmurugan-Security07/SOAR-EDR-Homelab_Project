@@ -201,7 +201,6 @@ On **yes**, two HTTP nodes run:
 The sensor changed from **On network** to **Isolated**.
 
 ![Before isolation](images/17-before-isolation.png)
-![Isolate Host returns 200](images/22-isolate-host-200.png)
 ![Sensor isolated](images/18-sensor-isolated.png)
 ![Sensors list](images/19-sensors-list-isolated.png)
 
